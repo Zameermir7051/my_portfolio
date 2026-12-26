@@ -12,7 +12,7 @@ Every push to `main` automatically syncs your updated website files to `/htdocs/
 1. Open this repository on GitHub → **Settings** → **Secrets and variables** → **Actions** → **New repository secret**.
 2. Add these 3 secrets from your InfinityFree Client Area → **FTP Details**:
    - `FTP_SERVER` → `ftpupload.net`
-   - `FTP_USERNAME` → your InfinityFree username (e.g. `if0_43718398`)
+   - `FTP_USERNAME` → your InfinityFree username (e.g. `if0_12345678`)
    - `FTP_PASSWORD` → your InfinityFree hosting account password
 3. Push any change to `main` (or go to **Actions → Deploy Portfolio to InfinityFree → Run workflow**) to deploy automatically.
 

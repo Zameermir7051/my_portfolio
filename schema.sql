@@ -16,9 +16,9 @@ CREATE TABLE IF NOT EXISTS `admin_users` (
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
 
 -- Default Admin Login: username = admin | password = Zameer@2026
--- Change this immediately inside admin.php -> Security
+-- Set your admin password hash during initial setup and update it in admin.php -> Security
 INSERT INTO `admin_users` (`id`, `username`, `salt`, `sha256_hash`, `password_hash`) VALUES
-(1, 'admin', 'zm_neon_2026_salt_9f3c', 'cf208e8966600faa1acf0dcd39d88b077ab50c10884571836a730dbfecaa239e', '')
+(1, 'admin', 'CHANGE_ME_SALT', 'CHANGE_ME_HASH', '')
 ON DUPLICATE KEY UPDATE `username` = VALUES(`username`);
 
 CREATE TABLE IF NOT EXISTS `site_profile` (

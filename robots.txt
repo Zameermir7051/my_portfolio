@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /admin.php
+Disallow: /config/
+Disallow: /api/
+Disallow: /lib/
+
+Sitemap: https://zameer.site.je/sitemap.xml

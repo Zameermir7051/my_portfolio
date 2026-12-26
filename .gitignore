@@ -1,0 +1,6 @@
+# Never commit live database credentials or uploaded user assets
+config/db.php
+uploads/*
+!uploads/.gitkeep
+.DS_Store
+*.log
